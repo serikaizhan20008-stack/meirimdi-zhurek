@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мейірімді жүрек | Жануарларға қамқорлық</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8faf5;
+    color: #263c30;
+}
+
+header {
+    background: #245b43;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #f4c879;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 7%;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #245b43;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #607166;
+}
+
+.hero img {
+    width: 420px;
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #245b43;
+    color: white;
+    padding: 13px 25px;
+    margin-top: 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #387b58;
+}
+
+section {
+    padding: 65px 7%;
+}
+
+.section-title {
+    text-align: center;
+    color: #245b43;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #718076;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px #00000012;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #245b43;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #66766c;
+    line-height: 1.6;
+}
+
+.green {
+    background: #eaf3e9;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.step {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.step h3 {
+    color: #245b43;
+    margin: 12px 0;
+}
+
+.pet {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px #00000012;
+}
+
+.pet img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.pet div {
+    padding: 20px;
+}
+
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    max-width: 650px;
+    margin: auto;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0 18px;
+    border: 1px solid #ccd9ce;
+    border-radius: 9px;
+    font-size: 15px;
+}
+
+label {
+    font-weight: bold;
+    color: #245b43;
+}
+
+textarea {
+    height: 100px;
+}
+
+#result {
+    margin-top: 15px;
+    padding: 15px;
+    background: #eaf3e9;
+    border-radius: 10px;
+    white-space: pre-wrap;
+}
+
+footer {
+    background: #245b43;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    line-height: 2;
+}
+
+@media(max-width: 600px) {
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🐾 Мейірімді жүрек</div>
+
+    <nav>
+        <a href="#home">Басты бет</a>
+        <a href="#care">Күтім</a>
+        <a href="#lost">Іздеу</a>
+        <a href="#adopt">Асырап алу</a>
+        <a href="#vet">Ветеринар</a>
+        <a href="#contact">Байланыс</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-text">
+        <h1>Әр жануар мейірімге лайық!</h1>
+
+        <p>
+        Жануарларға жауапкершілікпен қарау –
+        әр адамның міндеті. Оларға қамқорлық
+        көрсетіп, қауіпсіз өмір сүруіне көмектесейік!
+        </p>
+
+        <a href="#care" class="btn">Толығырақ білу</a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=900"
+    alt="Ит пен мысық">
+</div>
+
+<section id="care">
+    <h2 class="section-title">🐶 Үй жануарларын күту</h2>
+    <p class="subtitle">
+    Үй жануарларына дұрыс күтім жасау ережелері
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=800">
+            <div class="card-content">
+                <h3>🍖 Дұрыс тамақтану</h3>
+                <p>Жануарларға сапалы азық беріп,
+                әрдайым таза ауыз сумен қамтамасыз ету қажет.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=800">
+            <div class="card-content">
+                <h3>🛁 Тазалық</h3>
+                <p>Жануардың мекендейтін орнын таза ұстап,
+                оның жеке гигиенасына көңіл бөлу керек.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=800">
+            <div class="card-content">
+                <h3>❤️ Қамқорлық</h3>
+                <p>Жануарлармен ойнап, серуендеп,
+                оларға мейірім мен көңіл бөлу маңызды.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="green" id="lost">
+    <h2 class="section-title">🔎 Жоғалған жануарды іздеу</h2>
+
+    <p class="subtitle">
+    Жоғалған жануарды табу үшін мына әрекеттерді орындаңыз
+    </p>
+
+    <div class="steps">
+
+        <div class="step">
+            <h3>1. 📸 Фото дайындау</h3>
+            <p>Жануардың анық фотосын дайындаңыз.</p>
+        </div>
+
+        <div class="step">
+            <h3>2. 📍 Мекенжай</h3>
+            <p>Жоғалған жері мен уақытын көрсетіңіз.</p>
+        </div>
+
+        <div class="step">
+            <h3>3. 📢 Хабарландыру</h3>
+            <p>Әлеуметтік желілерде ақпарат таратыңыз.</p>
+        </div>
+
+        <div class="step">
+            <h3>4. 🤝 Көмек</h3>
+            <p>Ветеринарлар мен жануарларды қорғау ұйымдарына хабарласыңыз.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="adopt">
+    <h2 class="section-title">🏡 Жануарларды асырап алу</h2>
+
+    <p class="subtitle">
+    Панасыз жануарларға жаңа отбасы сыйлаңыз!
+    </p>
+
+    <div class="cards">
+
+        <div class="pet">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=800">
+            <div>
+                <h3>Ақтөс 🐶</h3>
+                <p>Мейірімді әрі белсенді ит.
+                Жаңа иесін күтеді.</p>
+            </div>
+        </div>
+
+        <div class="pet">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=800">
+            <div>
+                <h3>Мияу 🐱</h3>
+                <p>Сүйкімді әрі жуас мысық.
+                Үйге тез үйренеді.</p>
+            </div>
+        </div>
+
+        <div class="pet">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=800">
+            <div>
+                <h3>Марғау 🐈</h3>
+                <p>Ойынқұмар және көңілді.
+                Қамқор иесін іздейді.</p>
+            </div>
+        </div>
+
+    </div>
+    <p class="subtitle" style="margin-top:15px">
+    Ескерту: жануарлар сайт үлгісі үшін көрсетілген.
+    </p>
+</section>
+
+<section class="green" id="vet">
+    <h2 class="section-title">🏥 Ветеринарлық көмек</h2>
+
+    <p class="subtitle">
+    Жануарлардың денсаулығын қорғау – маңызды міндет.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-content">
+                <h3>💉 Вакцинация</h3>
+                <p>Жануарларды жұқпалы аурулардан
+                қорғау үшін уақытылы екпе жасату қажет.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>🩺 Медициналық тексеру</h3>
+                <p>Жануардың денсаулығын тұрақты
+                түрде ветеринарға тексертіп отырыңыз.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>❤️ Алғашқы көмек</h3>
+                <p>Жануар ауырса немесе жарақат алса,
+                дереу ветеринарлық клиникаға барыңыз.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">📢 Хабарландыру қалдыру</h2>
+
+    <p class="subtitle">
+    Жоғалған немесе табылған жануар туралы ақпарат енгізіңіз.
+    </p>
+
+    <form id="noticeForm">
+
+        <label>Хабарландыру түрі</label>
+        <select id="type">
+            <option>Жануар жоғалды</option>
+            <option>Жануар табылды</option>
+            <option>Асырап алуға беремін</option>
+        </select>
+
+        <label>Жануар туралы ақпарат</label>
+        <input id="animal" type="text"
+        placeholder="Ит немесе мысық..." required>
+
+        <label>Мекенжай</label>
+        <input id="place" type="text"
+        placeholder="Қала, көше..." required>
+
+        <label>Телефон нөмірі</label>
+        <input id="phone" type="tel"
+        placeholder="+7..." required>
+
+        <label>Қосымша ақпарат</label>
+        <textarea id="info"
+        placeholder="Толық мәлімет..."></textarea>
+
+        <button class="btn" type="submit">
+        Хабарландыруды көрсету
+        </button>
+
+        <div id="result" hidden></div>
+
+    </form>
+</section>
+
+<footer>
+    <h2>🐾 Мейірімді жүрек</h2>
+    <p>Жануарларға қамқорлық – адамгершіліктің белгісі.</p>
+    <p>© 2026 Барлық құқықтар қорғалған.</p>
+</footer>
+
+<script>
+document.getElementById("noticeForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const type = document.getElementById("type").value;
+    const animal = document.getElementById("animal").value;
+    const place = document.getElementById("place").value;
+    const phone = document.getElementById("phone").value;
+    const info = document.getElementById("info").value;
+
+    const result = document.getElementById("result");
+
+    result.hidden = false;
+    result.textContent =
+        "Хабарландыру:\n" +
+        "Түрі: " + type + "\n" +
+        "Жануар: " + animal + "\n" +
+        "Мекенжай: " + place + "\n" +
+        "Телефон: " + phone + "\n" +
+        "Ақпарат: " + info;
+});
+</script>
+
+</body>
+</html>
